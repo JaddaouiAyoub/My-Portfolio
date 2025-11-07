@@ -1,6 +1,6 @@
 import { SectionTitle } from "../components/SectionTitle";
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { useState } from "react";
 import easy from "../assets/easy.png";
 import recruit from "../assets/recruit.jpg";

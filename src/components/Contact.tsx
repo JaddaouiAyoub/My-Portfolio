@@ -2,7 +2,7 @@
 import { SectionTitle } from "../components/SectionTitle";
 import { motion } from "framer-motion";
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
-import { Mail, Linkedin, Github, Phone } from "lucide-react";
+import { Mail, Linkedin, Phone } from "lucide-react";
 
 export function Contact() {
   const contacts = [
