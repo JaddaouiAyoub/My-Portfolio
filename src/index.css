@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#FFF0F3] text-[#333333] transition-colors duration-500;
+}
+
+.dark body {
+  @apply bg-[#721b4e] text-[#F8F9FA];
+}
